@@ -91,10 +91,6 @@ En la carpeta `resultados/` se incluyen los CSV de la corrida usada en el artíc
   ```r
   install.packages(c("tidyverse", "haven", "here", "scales", "writexl"))
   ```
-- **Python** ≥ 3.9 con `openpyxl` (solo para el script 06):
-  ```bash
-  pip install openpyxl
-  ```
 
 Es normal que el script 04 muestre avisos de tipo *"Removed N rows containing non-finite values"*. Vienen del recorte del eje en la Figura 3 y no afectan los resultados.
 
